@@ -1,0 +1,25 @@
+{
+  "onset": {
+    "Description": "Seconds from the first sample of this file (source time minus SourceFirstSampleTime in the _ieeg.json)",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "0 (instantaneous); for BAD_nan and nan_gait_state rows: length of the NaN span",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Gait event (PDxx_Tn_gaitEVents_info.mat)",
+    "Levels": {
+      "left_foot_strike": "LFS_time",
+      "right_foot_strike": "RFS_time",
+      "walking_initiation_foot_strike": "initFS_time (first foot strike of each walking bout)",
+      "nan_gait_state": "Not-a-number (NaN) samples in the stateMvt channel only (the authors' gait-state code per LFP sample): from onset, for duration seconds, stateMvt holds NaN while every LFP channel holds valid values. Deliberately not named BAD_*: MNE drops annotations whose name starts with BAD for all channels (reject_by_annotation), which would discard valid LFP. Added on 19 Oct 2026 from a scan of every sample of the data (spans in code/fix-20261019_nan_spans.tsv); the data files are unchanged. To leave these spans out of an analysis that uses stateMvt: raw.annotations.rename({'nan_gait_state': 'BAD_nan_gait_state'})."
+    }
+  },
+  "value": {
+    "Description": "Locomotor state code at the foot strike (LFS_state/RFS_state 'state' column); same code set as the stateMvt channel, see README; n/a for initFS"
+  },
+  "sample": {
+    "Description": "onset x sampling frequency (0-based)"
+  }
+}

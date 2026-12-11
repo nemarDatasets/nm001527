@@ -1,0 +1,73 @@
+onset	duration	trial_type	value	epoch	bad_epoch	side	joint	comment	sample
+28.559	0.0	pushStart	high	1	True	right	Knee	steps from 8 N.m to 14 N.m	28559
+28.696	0.0	targetOn	high	1	True	right	Knee	steps from 8 N.m to 14 N.m	28696
+31.596	0.0	pushHold	high	1	True	right	Knee	steps from 8 N.m to 14 N.m	31596
+36.194	0.0	targetOff	high	1	True	right	Knee	steps from 8 N.m to 14 N.m	36194
+37.019	0.0	pushStop	high	1	True	right	Knee	steps from 8 N.m to 14 N.m	37019
+38.443	0.0	pushEnd	high	1	True	right	Knee	steps from 8 N.m to 14 N.m	38443
+52.339	0.0	pushStart	high	2	False	right	Knee	n/a	52339
+52.495	0.0	targetOn	high	2	False	right	Knee	n/a	52495
+52.741	0.0	pushHold	high	2	False	right	Knee	n/a	52741
+60.075	0.0	targetOff	high	2	False	right	Knee	n/a	60075
+62.019	0.0	pushStop	high	2	False	right	Knee	n/a	62019
+63.235	0.0	pushEnd	high	2	False	right	Knee	n/a	63235
+75.109	0.0	pushStart	low	3	False	right	Knee	n/a	75109
+75.479	0.0	pushHold	low	3	False	right	Knee	n/a	75479
+75.512	0.0	targetOn	low	3	False	right	Knee	n/a	75512
+80.509	0.0	targetOff	low	3	False	right	Knee	n/a	80509
+82.429	0.0	pushStop	low	3	False	right	Knee	n/a	82429
+83.471	0.0	pushEnd	low	3	False	right	Knee	n/a	83471
+93.444	0.0	targetOn	low	4	True	right	Knee	steps from 3N.m to 10N.m	93444
+94.504	0.0	pushStart	low	4	True	right	Knee	steps from 3N.m to 10N.m	94504
+95.068	0.0	pushHold	low	4	True	right	Knee	steps from 3N.m to 10N.m	95068
+99.646	0.0	targetOff	low	4	True	right	Knee	steps from 3N.m to 10N.m	99646
+101.599	0.0	pushStop	low	4	True	right	Knee	steps from 3N.m to 10N.m	101599
+104.019	0.0	pushEnd	low	4	True	right	Knee	steps from 3N.m to 10N.m	104019
+121.199	0.0	pushStart	high	5	False	right	Knee	n/a	121199
+121.41	0.0	targetOn	high	5	False	right	Knee	n/a	121410
+123.32	0.0	pushHold	high	5	False	right	Knee	n/a	123320
+131.199	0.0	pushStop	high	5	False	right	Knee	n/a	131199
+131.692	0.0	targetOff	high	5	False	right	Knee	n/a	131692
+133.226	0.0	pushEnd	high	5	False	right	Knee	n/a	133226
+140.894	0.0	targetOn	low	6	False	right	Knee	n/a	140894
+140.934	0.0	pushStart	low	6	False	right	Knee	n/a	140934
+141.352	0.0	pushHold	low	6	False	right	Knee	n/a	141352
+146.108	0.0	targetOff	low	6	False	right	Knee	n/a	146108
+148.399	0.0	pushStop	low	6	False	right	Knee	n/a	148399
+149.992	0.0	pushEnd	low	6	False	right	Knee	n/a	149992
+160.099	0.0	targetOn	low	7	False	right	Knee	n/a	160099
+160.199	0.0	pushStart	low	7	False	right	Knee	n/a	160199
+160.498	0.0	pushHold	low	7	False	right	Knee	n/a	160498
+165.373	0.0	targetOff	low	7	False	right	Knee	n/a	165373
+167.999	0.0	pushStop	low	7	False	right	Knee	n/a	167999
+168.727	0.0	pushEnd	low	7	False	right	Knee	n/a	168727
+180.099	0.0	pushStart	high	8	False	right	Knee	n/a	180099
+180.225	0.0	targetOn	high	8	False	right	Knee	n/a	180225
+181.093	0.0	pushHold	high	8	False	right	Knee	n/a	181093
+185.689	0.0	targetOff	high	8	False	right	Knee	n/a	185689
+188.099	0.0	pushStop	high	8	False	right	Knee	n/a	188099
+189.781	0.0	pushEnd	high	8	False	right	Knee	n/a	189781
+199.909	0.0	targetOn	low	9	True	right	Knee	steps from 5N.m to 10N.m	199909
+199.91	0.0	pushStart	low	9	True	right	Knee	steps from 5N.m to 10N.m	199910
+202.187	0.0	pushHold	low	9	True	right	Knee	steps from 5N.m to 10N.m	202187
+206.923	0.0	targetOff	low	9	True	right	Knee	steps from 5N.m to 10N.m	206923
+209.099	0.0	pushStop	low	9	True	right	Knee	steps from 5N.m to 10N.m	209099
+210.015	0.0	pushEnd	low	9	True	right	Knee	steps from 5N.m to 10N.m	210015
+221.676	0.0	targetOn	high	10	False	right	Knee	n/a	221676
+221.677	0.0	pushStart	high	10	False	right	Knee	n/a	221677
+227.112	0.0	pushHold	high	10	False	right	Knee	n/a	227112
+230.854	0.0	targetOff	high	10	False	right	Knee	n/a	230854
+231.799	0.0	pushStop	high	10	False	right	Knee	n/a	231799
+233.375	0.0	pushEnd	high	10	False	right	Knee	n/a	233375
+245.174	0.0	targetOn	low	11	False	right	Knee	n/a	245174
+245.175	0.0	pushStart	low	11	False	right	Knee	n/a	245175
+245.537	0.0	pushHold	low	11	False	right	Knee	n/a	245537
+250.288	0.0	targetOff	low	11	False	right	Knee	n/a	250288
+251.789	0.0	pushStop	low	11	False	right	Knee	n/a	251789
+252.35	0.0	pushEnd	low	11	False	right	Knee	n/a	252350
+265.199	0.0	pushStart	high	12	False	right	Knee	n/a	265199
+265.474	0.0	targetOn	high	12	False	right	Knee	n/a	265474
+265.726	0.0	pushHold	high	12	False	right	Knee	n/a	265726
+272.888	0.0	targetOff	high	12	False	right	Knee	n/a	272888
+273.678	0.0	pushStop	high	12	False	right	Knee	n/a	273678
+274.993	0.0	pushEnd	high	12	False	right	Knee	n/a	274993

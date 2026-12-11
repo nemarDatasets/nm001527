@@ -1,0 +1,12 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	group	status	status_description	description
+TA Left	EMG	µV	n/a	n/a	1499.9999999999993	n/a	n/a	good	n/a	surface EMG TA Left
+MG Left	EMG	µV	n/a	n/a	1499.9999999999993	n/a	n/a	good	n/a	surface EMG MG Left
+VL Left	EMG	µV	n/a	n/a	1499.9999999999993	n/a	n/a	good	n/a	surface EMG VL Left
+ST Left	EMG	µV	n/a	n/a	1499.9999999999993	n/a	n/a	good	n/a	surface EMG ST Left
+TRCP Left	EMG	µV	n/a	n/a	1499.9999999999993	n/a	n/a	good	n/a	surface EMG TRCP Left
+TA Right	EMG	µV	n/a	n/a	1499.9999999999993	n/a	n/a	good	n/a	surface EMG TA Right
+MG Right	EMG	µV	n/a	n/a	1499.9999999999993	n/a	n/a	good	n/a	surface EMG MG Right
+VL Right	EMG	µV	n/a	n/a	1499.9999999999993	n/a	n/a	good	n/a	surface EMG VL Right
+ST Right	EMG	µV	n/a	n/a	1499.9999999999993	n/a	n/a	good	n/a	surface EMG ST Right
+TRCP Right	EMG	µV	n/a	n/a	1499.9999999999993	n/a	n/a	good	n/a	surface EMG TRCP Right
+ABD	EMG	µV	n/a	n/a	1499.9999999999993	n/a	n/a	good	n/a	surface EMG ABD

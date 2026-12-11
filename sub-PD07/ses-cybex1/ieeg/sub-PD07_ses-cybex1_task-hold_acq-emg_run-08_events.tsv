@@ -1,0 +1,67 @@
+onset	duration	trial_type	value	epoch	bad_epoch	side	joint	comment	sample
+18.707333	0.0	targetOn	low	1	0.0	Left	Knee	<10Hz waves from 12.5 to 15s	28061
+19.092333	0.0	pushStart	low	1	0.0	Left	Knee	<10Hz waves from 12.5 to 15s	28638
+19.838333	0.0	pushHold	low	1	0.0	Left	Knee	<10Hz waves from 12.5 to 15s	29757
+24.655333	0.0	targetOff	low	1	0.0	Left	Knee	<10Hz waves from 12.5 to 15s	36983
+25.082333	0.0	pushStop	low	1	0.0	Left	Knee	<10Hz waves from 12.5 to 15s	37623
+27.121333	0.0	pushEnd	low	1	0.0	Left	Knee	<10Hz waves from 12.5 to 15s	40682
+34.393333	0.0	targetOn	high	2	0.0	Left	Knee	n/a	51590
+34.875333	0.0	pushStart	high	2	0.0	Left	Knee	n/a	52313
+36.969333	0.0	pushHold	high	2	0.0	Left	Knee	n/a	55454
+41.972333	0.0	targetOff	high	2	0.0	Left	Knee	n/a	62958
+42.257333	0.0	pushStop	high	2	0.0	Left	Knee	n/a	63386
+43.925333	0.0	pushEnd	high	2	0.0	Left	Knee	n/a	65888
+52.043333	0.0	targetOn	low	3	0.0	Left	Knee	n/a	78065
+52.368333	0.0	pushStart	low	3	0.0	Left	Knee	n/a	78552
+53.316333	0.0	pushHold	low	3	0.0	Left	Knee	n/a	79974
+58.123333	0.0	targetOff	low	3	0.0	Left	Knee	n/a	87185
+58.491333	0.0	pushStop	low	3	0.0	Left	Knee	n/a	87737
+59.763333	0.0	pushEnd	low	3	0.0	Left	Knee	n/a	89645
+68.058333	0.0	targetOn	high	4	0.0	Left	Knee	Relax before targetOFF	102087
+68.534333	0.0	pushStart	high	4	0.0	Left	Knee	Relax before targetOFF	102801
+69.847333	0.0	pushHold	high	4	0.0	Left	Knee	Relax before targetOFF	104771
+82.523333	0.0	targetOff	high	4	0.0	Left	Knee	Relax before targetOFF	123785
+82.524333	0.0	pushStop	high	4	0.0	Left	Knee	Relax before targetOFF	123786
+83.943333	0.0	pushEnd	high	4	0.0	Left	Knee	Relax before targetOFF	125915
+92.244333	0.0	targetOn	low	5	0.0	Left	Knee	n/a	138366
+92.826333	0.0	pushStart	low	5	0.0	Left	Knee	n/a	139239
+93.987333	0.0	pushHold	low	5	0.0	Left	Knee	n/a	140981
+98.622333	0.0	targetOff	low	5	0.0	Left	Knee	n/a	147933
+99.314333	0.0	pushStop	low	5	0.0	Left	Knee	n/a	148971
+100.580333	0.0	pushEnd	low	5	0.0	Left	Knee	n/a	150870
+108.726333	0.0	targetOn	high	6	1.0	Left	Knee	Relax at 125s. Trial reseted	163089
+109.212333	0.0	pushStart	high	6	1.0	Left	Knee	Relax at 125s. Trial reseted	163818
+110.996333	0.0	pushHold	high	6	1.0	Left	Knee	Relax at 125s. Trial reseted	166494
+124.040333	0.0	targetOff	high	6	1.0	Left	Knee	Relax at 125s. Trial reseted	186060
+124.425333	0.0	pushStop	high	6	1.0	Left	Knee	Relax at 125s. Trial reseted	186638
+126.077333	0.0	pushEnd	high	6	1.0	Left	Knee	Relax at 125s. Trial reseted	189116
+133.425333	0.0	targetOn	low	7	0.0	Left	Knee	n/a	200138
+133.802333	0.0	pushStart	low	7	0.0	Left	Knee	n/a	200703
+134.456333	0.0	pushHold	low	7	0.0	Left	Knee	n/a	201684
+139.306333	0.0	targetOff	low	7	0.0	Left	Knee	n/a	208959
+140.367333	0.0	pushStop	low	7	0.0	Left	Knee	n/a	210551
+141.978333	0.0	pushEnd	low	7	0.0	Left	Knee	n/a	212967
+149.541333	0.0	targetOn	low	8	0.0	Left	Knee	EMG contraction before push	224312
+150.139333	0.0	pushStart	low	8	0.0	Left	Knee	EMG contraction before push	225209
+151.195333	0.0	pushHold	low	8	0.0	Left	Knee	EMG contraction before push	226793
+155.922333	0.0	targetOff	low	8	0.0	Left	Knee	EMG contraction before push	233883
+156.502333	0.0	pushStop	low	8	0.0	Left	Knee	EMG contraction before push	234753
+158.155333	0.0	pushEnd	low	8	0.0	Left	Knee	EMG contraction before push	237233
+166.508333	0.0	targetOn	high	9	0.0	Left	Knee	n/a	249762
+167.278333	0.0	pushStart	high	9	0.0	Left	Knee	n/a	250917
+168.823333	0.0	pushHold	high	9	0.0	Left	Knee	n/a	253235
+178.388333	0.0	targetOff	high	9	0.0	Left	Knee	n/a	267582
+178.598333	0.0	pushStop	high	9	0.0	Left	Knee	n/a	267897
+181.199333	0.0	pushEnd	high	9	0.0	Left	Knee	n/a	271799
+188.116333	0.0	targetOn	low	10	0.0	Left	Knee	n/a	282174
+189.213333	0.0	pushStart	low	10	0.0	Left	Knee	n/a	283820
+189.670333	0.0	pushHold	low	10	0.0	Left	Knee	n/a	284505
+194.557333	0.0	targetOff	low	10	0.0	Left	Knee	n/a	291836
+195.036333	0.0	pushStop	low	10	0.0	Left	Knee	n/a	292554
+197.445333	0.0	pushEnd	low	10	0.0	Left	Knee	n/a	296168
+205.041333	0.0	targetOn	high	11	1.0	Left	Knee	EMG contraction before push	307562
+206.789333	0.0	pushStart	high	11	1.0	Left	Knee	EMG contraction before push	310184
+209.040333	0.0	pushHold	high	11	1.0	Left	Knee	EMG contraction before push	313560
+213.923333	0.0	targetOff	high	11	1.0	Left	Knee	EMG contraction before push	320885
+214.873333	0.0	pushStop	high	11	1.0	Left	Knee	EMG contraction before push	322310
+216.498333	0.0	pushEnd	high	11	1.0	Left	Knee	EMG contraction before push	324747

@@ -1,0 +1,187 @@
+onset	duration	trial_type	value	epoch	bad_epoch	side	joint	comment	sample
+9.815333	0.0	targetOn	low	1	0.0	right	Knee	n/a	14723
+10.301333	0.0	pushStart	low	1	0.0	right	Knee	n/a	15452
+10.663333	0.0	pushHold	low	1	0.0	right	Knee	n/a	15995
+15.577333	0.0	targetOff	low	1	0.0	right	Knee	n/a	23366
+15.900333	0.0	pushStop	low	1	0.0	right	Knee	n/a	23850
+16.239333	0.0	pushEnd	low	1	0.0	right	Knee	n/a	24359
+24.397333	0.0	targetOn	high	2	0.0	right	Knee	n/a	36596
+24.622333	0.0	pushStart	high	2	0.0	right	Knee	n/a	36933
+26.368333	0.0	pushHold	high	2	0.0	right	Knee	n/a	39552
+30.943333	0.0	targetOff	high	2	0.0	right	Knee	n/a	46415
+31.518333	0.0	pushStop	high	2	0.0	right	Knee	n/a	47277
+33.572333	0.0	pushEnd	high	2	0.0	right	Knee	n/a	50358
+41.742333	0.0	targetOn	low	3	0.0	right	Knee	n/a	62613
+42.109333	0.0	pushStart	low	3	0.0	right	Knee	n/a	63164
+42.930333	0.0	pushHold	low	3	0.0	right	Knee	n/a	64395
+47.542333	0.0	targetOff	low	3	0.0	right	Knee	n/a	71313
+48.147333	0.0	pushStop	low	3	0.0	right	Knee	n/a	72221
+48.746333	0.0	pushEnd	low	3	0.0	right	Knee	n/a	73119
+53.949333	0.0	pushStart	high	4	0.0	right	Knee	n/a	80924
+54.260333	0.0	targetOn	high	4	0.0	right	Knee	n/a	81390
+56.100333	0.0	pushHold	high	4	0.0	right	Knee	n/a	84150
+60.869333	0.0	targetOff	high	4	0.0	right	Knee	n/a	91304
+61.661333	0.0	pushStop	high	4	0.0	right	Knee	n/a	92492
+62.177333	0.0	pushEnd	high	4	0.0	right	Knee	n/a	93266
+67.861333	0.0	targetOn	low	5	0.0	right	Knee	n/a	101792
+68.361333	0.0	pushStart	low	5	0.0	right	Knee	n/a	102542
+68.682333	0.0	pushHold	low	5	0.0	right	Knee	n/a	103023
+74.107333	0.0	targetOff	low	5	0.0	right	Knee	n/a	111161
+75.449333	0.0	pushStop	low	5	0.0	right	Knee	n/a	113174
+75.876333	0.0	pushEnd	low	5	0.0	right	Knee	n/a	113814
+81.077333	0.0	targetOn	high	6	1.0	right	Knee	started before targetON	121616
+81.507333	0.0	pushStart	high	6	1.0	right	Knee	started before targetON	122261
+82.889333	0.0	pushHold	high	6	1.0	right	Knee	started before targetON	124334
+87.491333	0.0	targetOff	high	6	1.0	right	Knee	started before targetON	131237
+87.865333	0.0	pushStop	high	6	1.0	right	Knee	started before targetON	131798
+89.030333	0.0	pushEnd	high	6	1.0	right	Knee	started before targetON	133545
+95.545333	0.0	targetOn	low	7	0.0	right	Knee	n/a	143318
+95.876333	0.0	pushStart	low	7	0.0	right	Knee	n/a	143814
+96.660333	0.0	pushHold	low	7	0.0	right	Knee	n/a	144990
+101.371333	0.0	targetOff	low	7	0.0	right	Knee	n/a	152057
+101.957333	0.0	pushStop	low	7	0.0	right	Knee	n/a	152936
+102.622333	0.0	pushEnd	low	7	0.0	right	Knee	n/a	153933
+110.823333	0.0	targetOn	high	8	0.0	right	Knee	n/a	166235
+111.244333	0.0	pushStart	high	8	0.0	right	Knee	n/a	166866
+112.028333	0.0	pushHold	high	8	0.0	right	Knee	n/a	168042
+116.956333	0.0	targetOff	high	8	0.0	right	Knee	n/a	175434
+117.577333	0.0	pushStop	high	8	0.0	right	Knee	n/a	176366
+118.899333	0.0	pushEnd	high	8	0.0	right	Knee	n/a	178349
+125.009333	0.0	targetOn	low	9	0.0	right	Knee	n/a	187514
+125.432333	0.0	pushStart	low	9	0.0	right	Knee	n/a	188148
+126.316333	0.0	pushHold	low	9	0.0	right	Knee	n/a	189474
+130.772333	0.0	targetOff	low	9	0.0	right	Knee	n/a	196158
+132.899333	0.0	pushStop	low	9	0.0	right	Knee	n/a	199349
+133.654333	0.0	pushEnd	low	9	0.0	right	Knee	n/a	200481
+139.425333	0.0	targetOn	high	10	0.0	right	Knee	n/a	209138
+140.030333	0.0	pushStart	high	10	0.0	right	Knee	n/a	210045
+141.137333	0.0	pushHold	high	10	0.0	right	Knee	n/a	211706
+145.922333	0.0	targetOff	high	10	0.0	right	Knee	n/a	218883
+146.318333	0.0	pushStop	high	10	0.0	right	Knee	n/a	219477
+147.187333	0.0	pushEnd	high	10	0.0	right	Knee	n/a	220781
+152.827333	0.0	targetOn	low	11	0.0	right	Knee	n/a	229241
+154.199333	0.0	pushStart	low	11	0.0	right	Knee	n/a	231299
+154.657333	0.0	pushHold	low	11	0.0	right	Knee	n/a	231986
+159.602333	0.0	targetOff	low	11	0.0	right	Knee	n/a	239403
+161.499333	0.0	pushStop	low	11	0.0	right	Knee	n/a	242249
+161.798333	0.0	pushEnd	low	11	0.0	right	Knee	n/a	242697
+168.952333	0.0	targetOn	high	12	0.0	right	Knee	n/a	253428
+168.981333	0.0	pushStart	high	12	0.0	right	Knee	n/a	253472
+172.099333	0.0	pushHold	high	12	0.0	right	Knee	n/a	258149
+174.888333	0.0	targetOff	high	12	0.0	right	Knee	n/a	262332
+175.380333	0.0	pushStop	high	12	0.0	right	Knee	n/a	263070
+176.376333	0.0	pushEnd	high	12	0.0	right	Knee	n/a	264564
+181.508333	0.0	targetOn	high	13	0.0	right	Knee	n/a	272262
+181.987333	0.0	pushStart	high	13	0.0	right	Knee	n/a	272981
+182.736333	0.0	pushHold	high	13	0.0	right	Knee	n/a	274104
+187.589333	0.0	targetOff	high	13	0.0	right	Knee	n/a	281384
+187.881333	0.0	pushStop	high	13	0.0	right	Knee	n/a	281822
+188.766333	0.0	pushEnd	high	13	0.0	right	Knee	n/a	283149
+195.643333	0.0	targetOn	low	14	0.0	right	Knee	n/a	293465
+195.942333	0.0	pushStart	low	14	0.0	right	Knee	n/a	293913
+196.369333	0.0	pushHold	low	14	0.0	right	Knee	n/a	294554
+201.273333	0.0	targetOff	low	14	0.0	right	Knee	n/a	301910
+202.136333	0.0	pushStop	low	14	0.0	right	Knee	n/a	303204
+202.661333	0.0	pushEnd	low	14	0.0	right	Knee	n/a	303992
+209.456333	0.0	targetOn	high	15	0.0	right	Knee	n/a	314184
+209.822333	0.0	pushStart	high	15	0.0	right	Knee	n/a	314733
+210.980333	0.0	pushHold	high	15	0.0	right	Knee	n/a	316470
+215.552333	0.0	targetOff	high	15	0.0	right	Knee	n/a	323328
+216.252333	0.0	pushStop	high	15	0.0	right	Knee	n/a	324378
+217.015333	0.0	pushEnd	high	15	0.0	right	Knee	n/a	325523
+224.085333	0.0	targetOn	low	16	0.0	right	Knee	n/a	336128
+224.440333	0.0	pushStart	low	16	0.0	right	Knee	n/a	336660
+224.794333	0.0	pushHold	low	16	0.0	right	Knee	n/a	337191
+229.701333	0.0	targetOff	low	16	0.0	right	Knee	n/a	344552
+230.145333	0.0	pushStop	low	16	0.0	right	Knee	n/a	345218
+230.676333	0.0	pushEnd	low	16	0.0	right	Knee	n/a	346014
+237.506333	0.0	targetOn	high	17	0.0	right	Knee	n/a	356259
+238.451333	0.0	pushStart	high	17	0.0	right	Knee	n/a	357677
+239.212333	0.0	pushHold	high	17	0.0	right	Knee	n/a	358818
+244.103333	0.0	targetOff	high	17	0.0	right	Knee	n/a	366155
+244.570333	0.0	pushStop	high	17	0.0	right	Knee	n/a	366855
+245.362333	0.0	pushEnd	high	17	0.0	right	Knee	n/a	368043
+249.938333	0.0	targetOn	low	18	1.0	right	Knee	fail start before targetON	374907
+250.382333	0.0	pushStart	low	18	1.0	right	Knee	fail start before targetON	375573
+250.679333	0.0	pushHold	low	18	1.0	right	Knee	fail start before targetON	376019
+255.586333	0.0	targetOff	low	18	1.0	right	Knee	fail start before targetON	383379
+255.890333	0.0	pushStop	low	18	1.0	right	Knee	fail start before targetON	383835
+256.444333	0.0	pushEnd	low	18	1.0	right	Knee	fail start before targetON	384666
+263.588333	0.0	targetOn	low	19	0.0	right	Knee	n/a	395382
+263.992333	0.0	pushStart	low	19	0.0	right	Knee	n/a	395988
+264.514333	0.0	pushHold	low	19	0.0	right	Knee	n/a	396771
+269.318333	0.0	targetOff	low	19	0.0	right	Knee	n/a	403977
+269.813333	0.0	pushStop	low	19	0.0	right	Knee	n/a	404720
+270.522333	0.0	pushEnd	low	19	0.0	right	Knee	n/a	405783
+275.685333	0.0	targetOn	high	20	0.0	right	Knee	n/a	413528
+276.142333	0.0	pushStart	high	20	0.0	right	Knee	n/a	414213
+276.768333	0.0	pushHold	high	20	0.0	right	Knee	n/a	415152
+281.717333	0.0	targetOff	high	20	0.0	right	Knee	n/a	422576
+282.110333	0.0	pushStop	high	20	0.0	right	Knee	n/a	423165
+282.787333	0.0	pushEnd	high	20	0.0	right	Knee	n/a	424181
+290.303333	0.0	targetOn	high	21	0.0	right	Knee	n/a	435455
+290.643333	0.0	pushStart	high	21	0.0	right	Knee	n/a	435965
+291.352333	0.0	pushHold	high	21	0.0	right	Knee	n/a	437028
+296.300333	0.0	targetOff	high	21	0.0	right	Knee	n/a	444450
+296.596333	0.0	pushStop	high	21	0.0	right	Knee	n/a	444894
+297.399333	0.0	pushEnd	high	21	0.0	right	Knee	n/a	446099
+302.837333	0.0	targetOn	low	22	0.0	right	Knee	n/a	454256
+303.290333	0.0	pushStart	low	22	0.0	right	Knee	n/a	454935
+303.921333	0.0	pushHold	low	22	0.0	right	Knee	n/a	455882
+308.667333	0.0	targetOff	low	22	0.0	right	Knee	n/a	463001
+309.586333	0.0	pushStop	low	22	0.0	right	Knee	n/a	464379
+310.145333	0.0	pushEnd	low	22	0.0	right	Knee	n/a	465218
+316.870333	0.0	targetOn	high	23	0.0	right	Knee	n/a	475305
+317.402333	0.0	pushStart	high	23	0.0	right	Knee	n/a	476103
+318.662333	0.0	pushHold	high	23	0.0	right	Knee	n/a	477993
+323.451333	0.0	targetOff	high	23	0.0	right	Knee	n/a	485177
+323.800333	0.0	pushStop	high	23	0.0	right	Knee	n/a	485700
+324.592333	0.0	pushEnd	high	23	0.0	right	Knee	n/a	486888
+331.350333	0.0	targetOn	low	24	0.0	right	Knee	n/a	497025
+333.799333	0.0	pushStart	low	24	0.0	right	Knee	n/a	500699
+334.080333	0.0	pushHold	low	24	0.0	right	Knee	n/a	501120
+339.016333	0.0	targetOff	low	24	0.0	right	Knee	n/a	508524
+340.299333	0.0	pushStop	low	24	0.0	right	Knee	n/a	510449
+340.962333	0.0	pushEnd	low	24	0.0	right	Knee	n/a	511443
+345.453333	0.0	targetOn	high	25	0.0	right	Knee	n/a	518180
+345.810333	0.0	pushStart	high	25	0.0	right	Knee	n/a	518715
+346.946333	0.0	pushHold	high	25	0.0	right	Knee	n/a	520419
+351.666333	0.0	targetOff	high	25	0.0	right	Knee	n/a	527499
+352.373333	0.0	pushStop	high	25	0.0	right	Knee	n/a	528560
+353.371333	0.0	pushEnd	high	25	0.0	right	Knee	n/a	530057
+360.787333	0.0	targetOn	low	26	0.0	right	Knee	n/a	541181
+361.999333	0.0	pushStart	low	26	0.0	right	Knee	n/a	542999
+362.634333	0.0	pushHold	low	26	0.0	right	Knee	n/a	543951
+367.315333	0.0	targetOff	low	26	0.0	right	Knee	n/a	550973
+368.027333	0.0	pushStop	low	26	0.0	right	Knee	n/a	552041
+368.805333	0.0	pushEnd	low	26	0.0	right	Knee	n/a	553208
+379.250333	0.0	targetOn	high	27	1.0	right	Knee	fail start before targetON	568875
+379.593333	0.0	pushStart	high	27	1.0	right	Knee	fail start before targetON	569390
+380.643333	0.0	pushHold	high	27	1.0	right	Knee	fail start before targetON	570965
+385.347333	0.0	targetOff	high	27	1.0	right	Knee	fail start before targetON	578021
+385.816333	0.0	pushStop	high	27	1.0	right	Knee	fail start before targetON	578724
+386.804333	0.0	pushEnd	high	27	1.0	right	Knee	fail start before targetON	580206
+391.301333	0.0	targetOn	low	28	0.0	right	Knee	n/a	586952
+391.995333	0.0	pushStart	low	28	0.0	right	Knee	n/a	587993
+392.493333	0.0	pushHold	low	28	0.0	right	Knee	n/a	588740
+397.316333	0.0	targetOff	low	28	0.0	right	Knee	n/a	595974
+397.675333	0.0	pushStop	low	28	0.0	right	Knee	n/a	596513
+398.316333	0.0	pushEnd	low	28	0.0	right	Knee	n/a	597474
+405.467333	0.0	targetOn	high	29	0.0	right	Knee	n/a	608201
+406.243333	0.0	pushStart	high	29	0.0	right	Knee	n/a	609365
+407.736333	0.0	pushHold	high	29	0.0	right	Knee	n/a	611604
+412.266333	0.0	targetOff	high	29	0.0	right	Knee	n/a	618399
+415.399333	0.0	pushStop	high	29	0.0	right	Knee	n/a	623099
+416.439333	0.0	pushEnd	high	29	0.0	right	Knee	n/a	624659
+424.885333	0.0	targetOn	low	30	0.0	right	Knee	n/a	637328
+425.406333	0.0	pushStart	low	30	0.0	right	Knee	n/a	638109
+426.237333	0.0	pushHold	low	30	0.0	right	Knee	n/a	639356
+430.730333	0.0	targetOff	low	30	0.0	right	Knee	n/a	646095
+430.784333	0.0	pushStop	low	30	0.0	right	Knee	n/a	646176
+431.671333	0.0	pushEnd	low	30	0.0	right	Knee	n/a	647507
+436.397333	0.0	targetOn	low	31	1.0	right	Knee	no torque data at the end	654596
+436.399333	0.0	pushStart	low	31	1.0	right	Knee	no torque data at the end	654599
+437.141333	0.0	pushHold	low	31	1.0	right	Knee	no torque data at the end	655712
+442.077333	0.0	targetOff	low	31	1.0	right	Knee	no torque data at the end	663116
+442.985333	0.0	pushStop	low	31	1.0	right	Knee	no torque data at the end	664478
+443.872333	0.0	pushEnd	low	31	1.0	right	Knee	no torque data at the end	665808

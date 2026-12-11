@@ -1,0 +1,13 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	group	status	status_description	description
+LTA	EMG	n/a	n/a	n/a	1499.9999999999993	n/a	n/a	good	n/a	surface EMG LTA; unit not stored in the source file (99th percentile of |value| = 265.1)
+LMG	EMG	n/a	n/a	n/a	1499.9999999999993	n/a	n/a	good	n/a	surface EMG LMG; unit not stored in the source file (99th percentile of |value| = 144)
+LLG	EMG	n/a	n/a	n/a	1499.9999999999993	n/a	n/a	good	n/a	surface EMG LLG; unit not stored in the source file (99th percentile of |value| = 136.4)
+LVL	EMG	n/a	n/a	n/a	1499.9999999999993	n/a	n/a	good	n/a	surface EMG LVL; unit not stored in the source file (99th percentile of |value| = 1192)
+LRF	EMG	n/a	n/a	n/a	1499.9999999999993	n/a	n/a	good	n/a	surface EMG LRF; unit not stored in the source file (99th percentile of |value| = 306.3)
+LST	EMG	n/a	n/a	n/a	1499.9999999999993	n/a	n/a	good	n/a	surface EMG LST; unit not stored in the source file (99th percentile of |value| = 314.2)
+RTA	EMG	n/a	n/a	n/a	1499.9999999999993	n/a	n/a	good	n/a	surface EMG RTA; unit not stored in the source file (99th percentile of |value| = 1721)
+RMG	EMG	n/a	n/a	n/a	1499.9999999999993	n/a	n/a	good	n/a	surface EMG RMG; unit not stored in the source file (99th percentile of |value| = 258)
+RLG	EMG	n/a	n/a	n/a	1499.9999999999993	n/a	n/a	good	n/a	surface EMG RLG; unit not stored in the source file (99th percentile of |value| = 325.4)
+RVL	EMG	n/a	n/a	n/a	1499.9999999999993	n/a	n/a	good	n/a	surface EMG RVL; unit not stored in the source file (99th percentile of |value| = 119.3)
+RRF	EMG	n/a	n/a	n/a	1499.9999999999993	n/a	n/a	good	n/a	surface EMG RRF; unit not stored in the source file (99th percentile of |value| = 202.9)
+RST	EMG	n/a	n/a	n/a	1499.9999999999993	n/a	n/a	good	n/a	surface EMG RST; unit not stored in the source file (99th percentile of |value| = 190.4)

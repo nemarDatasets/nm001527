@@ -1,0 +1,3 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	group	status	status_description	description
+Target	MISC	N.m	n/a	n/a	1080.0	n/a	n/a	good	n/a	kin channel 'Target' of the isokinetic dynamometer
+Torque	MISC	N.m	n/a	n/a	1080.0	n/a	n/a	good	n/a	kin channel 'Torque' of the isokinetic dynamometer

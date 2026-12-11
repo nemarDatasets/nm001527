@@ -1,0 +1,7 @@
+name	x	y	z	size	group	anatomical_label	hemisphere	description
+ONE THREE LEFT	n/a	n/a	n/a	n/a	STN_L	subthalamic nucleus	L	bipolar recording channel of the STN DBS lead (contact pair in the name)
+ONE THREE RIGHT	n/a	n/a	n/a	n/a	STN_R	subthalamic nucleus	R	bipolar recording channel of the STN DBS lead (contact pair in the name)
+ZERO THREE LEFT	n/a	n/a	n/a	n/a	STN_L	subthalamic nucleus	L	bipolar recording channel of the STN DBS lead (contact pair in the name)
+ZERO THREE RIGHT	n/a	n/a	n/a	n/a	STN_R	subthalamic nucleus	R	bipolar recording channel of the STN DBS lead (contact pair in the name)
+ZERO TWO LEFT	n/a	n/a	n/a	n/a	STN_L	subthalamic nucleus	L	bipolar recording channel of the STN DBS lead (contact pair in the name)
+ZERO TWO RIGHT	n/a	n/a	n/a	n/a	STN_R	subthalamic nucleus	R	bipolar recording channel of the STN DBS lead (contact pair in the name)

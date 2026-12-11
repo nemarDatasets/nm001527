@@ -1,0 +1,7 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	group	status	status_description	description
+Left TA	EMG	n/a	n/a	n/a	1000.0	n/a	n/a	good	n/a	surface EMG Left TA; unit not stored in the source file (99th percentile of |value| = 0.03265)
+Left MG	EMG	n/a	n/a	n/a	1000.0	n/a	n/a	good	n/a	surface EMG Left MG; unit not stored in the source file (99th percentile of |value| = 0.1155)
+Left LG	EMG	n/a	n/a	n/a	1000.0	n/a	n/a	good	n/a	surface EMG Left LG; unit not stored in the source file (99th percentile of |value| = 0.03464)
+Left RF	EMG	n/a	n/a	n/a	1000.0	n/a	n/a	good	n/a	surface EMG Left RF; unit not stored in the source file (99th percentile of |value| = 0.04449)
+Left VL	EMG	n/a	n/a	n/a	1000.0	n/a	n/a	good	n/a	surface EMG Left VL; unit not stored in the source file (99th percentile of |value| = 0.03679)
+Left ST	EMG	n/a	n/a	n/a	1000.0	n/a	n/a	good	n/a	surface EMG Left ST; unit not stored in the source file (99th percentile of |value| = 0.03357)

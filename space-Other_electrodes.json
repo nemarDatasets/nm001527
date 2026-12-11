@@ -1,0 +1,12 @@
+{
+  "SpatialReference": "none: no x/y/z electrode coordinates are included in the source release",
+  "anatomical_label": {
+    "Description": "Target structure of the DBS lead (article)"
+  },
+  "hemisphere": {
+    "Description": "Side from the channel name (Left/Right)"
+  },
+  "description": {
+    "Description": "Channel kind"
+  }
+}

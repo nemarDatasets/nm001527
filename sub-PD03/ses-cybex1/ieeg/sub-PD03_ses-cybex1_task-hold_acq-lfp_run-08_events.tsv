@@ -1,0 +1,11 @@
+onset	duration	trial_type	value	epoch	bad_epoch	side	joint	comment	sample
+18.629508	0.0	pushStart	low	1	0.0	Right	Knee	n/a	18630
+24.649847	0.0	pushStop	low	1	0.0	Right	Knee	n/a	24650
+30.290525	0.0	pushStart	low	2	0.0	Right	Knee	n/a	30291
+36.148153	0.0	pushStop	low	2	0.0	Right	Knee	n/a	36148
+41.029508	0.0	pushStart	low	3	0.0	Right	Knee	n/a	41030
+47.104085	0.0	pushStop	low	3	0.0	Right	Knee	n/a	47104
+51.985441	0.0	pushStart	low	4	0.0	Right	Knee	n/a	51985
+58.168492	0.0	pushStop	low	4	0.0	Right	Knee	n/a	58168
+63.158322	0.0	pushStart	low	5	0.0	Right	Knee	n/a	63158
+69.558322	0.0	pushStop	low	5	0.0	Right	Knee	n/a	69558

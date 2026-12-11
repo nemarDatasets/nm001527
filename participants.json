@@ -1,0 +1,24 @@
+{
+  "participant_id": {
+    "Description": "sub-<code numbering of the release> (PDxx folder names)"
+  },
+  "manuscript_id": {
+    "Description": "Patient label in the article (release file patientNumbering.xlsx: E = externalised patients, P = Percept patients); n/a = not listed there"
+  },
+  "lfp_recording_system": {
+    "Description": "From patientNumbering.xlsx: 'Externalised patients' (LFP recorded from the externalised DBS leads after surgery) or 'Percept patients' (LFP streamed by the implanted Medtronic Percept PC)"
+  },
+  "age": {
+    "Description": "Not in the release (article table, not linked to code numbering here)",
+    "Units": "year"
+  },
+  "sex": {
+    "Description": "Not in the release"
+  },
+  "diagnosis": {
+    "Description": "Parkinson's disease with bilateral STN DBS (article)"
+  },
+  "sessions": {
+    "Description": "BIDS sessions present for the participant"
+  }
+}

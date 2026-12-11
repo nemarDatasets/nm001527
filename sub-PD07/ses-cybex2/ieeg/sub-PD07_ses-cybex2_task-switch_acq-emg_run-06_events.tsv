@@ -1,0 +1,115 @@
+onset	duration	trial_type	value	epoch	bad_epoch	side	joint	comment	sample
+11.169333	0.0	targetOn	high2low	1	False	Left	Knee	n/a	16754
+13.349333	0.0	pushStart	high2low	1	False	Left	Knee	n/a	20024
+15.219333	0.0	pushHold	high2low	1	False	Left	Knee	n/a	22829
+20.652333	0.0	targetOff	high2low	1	False	Left	Knee	n/a	30978
+21.152333	0.0	pushStop	high2low	1	False	Left	Knee	n/a	31728
+22.099333	0.0	pushEnd	high2low	1	False	Left	Knee	n/a	33149
+29.869333	0.0	targetOn	low2high	2	False	Left	Knee	n/a	44804
+30.771333	0.0	pushStart	low2high	2	False	Left	Knee	n/a	46157
+31.456333	0.0	pushHold	low2high	2	False	Left	Knee	n/a	47184
+38.395333	0.0	targetOff	low2high	2	False	Left	Knee	n/a	57593
+38.906333	0.0	pushStop	low2high	2	False	Left	Knee	n/a	58359
+40.561333	0.0	pushEnd	low2high	2	False	Left	Knee	n/a	60842
+48.905333	0.0	targetOn	high2low	3	True	Left	Knee	pulls before initiation	73358
+49.199333	0.0	pushStart	high2low	3	True	Left	Knee	pulls before initiation	73799
+50.323333	0.0	pushHold	high2low	3	True	Left	Knee	pulls before initiation	75485
+56.147333	0.0	targetOff	high2low	3	True	Left	Knee	pulls before initiation	84221
+56.698333	0.0	pushStop	high2low	3	True	Left	Knee	pulls before initiation	85047
+57.498333	0.0	pushEnd	high2low	3	True	Left	Knee	pulls before initiation	86247
+66.801333	0.0	targetOn	low2high	4	False	Left	Knee	n/a	100202
+67.360333	0.0	pushStart	low2high	4	False	Left	Knee	n/a	101040
+68.179333	0.0	pushHold	low2high	4	False	Left	Knee	n/a	102269
+77.018333	0.0	targetOff	low2high	4	False	Left	Knee	n/a	115527
+77.199333	0.0	pushStop	low2high	4	False	Left	Knee	n/a	115799
+79.569333	0.0	pushEnd	low2high	4	False	Left	Knee	n/a	119354
+85.670333	0.0	targetOn	low2high	5	False	Left	Knee	n/a	128505
+86.131333	0.0	pushStart	low2high	5	False	Left	Knee	n/a	129197
+87.049333	0.0	pushHold	low2high	5	False	Left	Knee	n/a	130574
+93.250333	0.0	targetOff	low2high	5	False	Left	Knee	n/a	139875
+93.925333	0.0	pushStop	low2high	5	False	Left	Knee	n/a	140888
+95.424333	0.0	pushEnd	low2high	5	False	Left	Knee	n/a	143136
+102.117333	0.0	targetOn	high2low	6	False	Left	Knee	n/a	153176
+103.218333	0.0	pushStart	high2low	6	False	Left	Knee	n/a	154827
+104.103333	0.0	pushHold	high2low	6	False	Left	Knee	n/a	156155
+110.400333	0.0	targetOff	high2low	6	False	Left	Knee	n/a	165600
+111.295333	0.0	pushStop	high2low	6	False	Left	Knee	n/a	166943
+112.464333	0.0	pushEnd	high2low	6	False	Left	Knee	n/a	168696
+119.866333	0.0	targetOn	low2high	7	False	Left	Knee	n/a	179799
+120.647333	0.0	pushStart	low2high	7	False	Left	Knee	n/a	180971
+121.307333	0.0	pushHold	low2high	7	False	Left	Knee	n/a	181961
+132.467333	0.0	targetOff	low2high	7	False	Left	Knee	n/a	198701
+132.762333	0.0	pushStop	low2high	7	False	Left	Knee	n/a	199143
+134.597333	0.0	pushEnd	low2high	7	False	Left	Knee	n/a	201896
+141.285333	0.0	targetOn	high2low	8	False	Left	Knee	n/a	211928
+141.799333	0.0	pushStart	high2low	8	False	Left	Knee	n/a	212699
+142.694333	0.0	pushHold	high2low	8	False	Left	Knee	n/a	214041
+148.933333	0.0	targetOff	high2low	8	False	Left	Knee	n/a	223400
+149.524333	0.0	pushStop	high2low	8	False	Left	Knee	n/a	224286
+150.629333	0.0	pushEnd	high2low	8	False	Left	Knee	n/a	225944
+158.539333	0.0	targetOn	low2high	9	False	Left	Knee	n/a	237809
+159.053333	0.0	pushStart	low2high	9	False	Left	Knee	n/a	238580
+159.637333	0.0	pushHold	low2high	9	False	Left	Knee	n/a	239456
+165.865333	0.0	targetOff	low2high	9	False	Left	Knee	n/a	248798
+166.220333	0.0	pushStop	low2high	9	False	Left	Knee	n/a	249330
+167.788333	0.0	pushEnd	low2high	9	False	Left	Knee	n/a	251682
+175.478333	0.0	targetOn	high2low	10	True	Left	Knee	unclear stop	263217
+175.916333	0.0	pushStart	high2low	10	True	Left	Knee	unclear stop	263874
+176.794333	0.0	pushHold	high2low	10	True	Left	Knee	unclear stop	265191
+182.797333	0.0	targetOff	high2low	10	True	Left	Knee	unclear stop	274196
+183.134333	0.0	pushStop	high2low	10	True	Left	Knee	unclear stop	274701
+186.130333	0.0	pushEnd	high2low	10	True	Left	Knee	unclear stop	279195
+194.365333	0.0	targetOn	low2high	11	False	Left	Knee	n/a	291548
+195.039333	0.0	pushStart	low2high	11	False	Left	Knee	n/a	292559
+195.770333	0.0	pushHold	low2high	11	False	Left	Knee	n/a	293655
+201.681333	0.0	targetOff	low2high	11	False	Left	Knee	n/a	302522
+202.063333	0.0	pushStop	low2high	11	False	Left	Knee	n/a	303095
+204.236333	0.0	pushEnd	low2high	11	False	Left	Knee	n/a	306354
+210.065333	0.0	targetOn	high2low	12	False	Left	Knee	n/a	315098
+211.599333	0.0	pushStart	high2low	12	False	Left	Knee	n/a	317399
+212.245333	0.0	pushHold	high2low	12	False	Left	Knee	n/a	318368
+218.467333	0.0	targetOff	high2low	12	False	Left	Knee	n/a	327701
+219.172333	0.0	pushStop	high2low	12	False	Left	Knee	n/a	328758
+223.030333	0.0	pushEnd	high2low	12	False	Left	Knee	n/a	334545
+234.832333	0.0	targetOn	high2low	13	True	Left	Knee	almost release during low push	352248
+235.832333	0.0	pushStart	high2low	13	True	Left	Knee	almost release during low push	353748
+236.846333	0.0	pushHold	high2low	13	True	Left	Knee	almost release during low push	355269
+246.413333	0.0	targetOff	high2low	13	True	Left	Knee	almost release during low push	369620
+246.946333	0.0	pushStop	high2low	13	True	Left	Knee	almost release during low push	370419
+248.471333	0.0	pushEnd	high2low	13	True	Left	Knee	almost release during low push	372707
+255.647333	0.0	targetOn	high2low	14	False	Left	Knee	n/a	383471
+256.338333	0.0	pushStart	high2low	14	False	Left	Knee	n/a	384507
+257.119333	0.0	pushHold	high2low	14	False	Left	Knee	n/a	385679
+263.181333	0.0	targetOff	high2low	14	False	Left	Knee	n/a	394772
+263.799333	0.0	pushStop	high2low	14	False	Left	Knee	n/a	395699
+265.868333	0.0	pushEnd	high2low	14	False	Left	Knee	n/a	398802
+272.346333	0.0	targetOn	low2high	15	False	Left	Knee	n/a	408519
+272.954333	0.0	pushStart	low2high	15	False	Left	Knee	n/a	409431
+273.567333	0.0	pushHold	low2high	15	False	Left	Knee	n/a	410351
+279.713333	0.0	targetOff	low2high	15	False	Left	Knee	n/a	419570
+279.989333	0.0	pushStop	low2high	15	False	Left	Knee	n/a	419984
+281.688333	0.0	pushEnd	low2high	15	False	Left	Knee	n/a	422532
+288.979333	0.0	targetOn	high2low	16	False	Left	Knee	n/a	433469
+290.080333	0.0	pushStart	high2low	16	False	Left	Knee	n/a	435120
+290.720333	0.0	pushHold	high2low	16	False	Left	Knee	n/a	436080
+297.029333	0.0	targetOff	high2low	16	False	Left	Knee	n/a	445544
+297.749333	0.0	pushStop	high2low	16	False	Left	Knee	n/a	446624
+299.231333	0.0	pushEnd	high2low	16	False	Left	Knee	n/a	448847
+311.447333	0.0	targetOn	low2high	17	False	Left	Knee	n/a	467171
+311.943333	0.0	pushStart	low2high	17	False	Left	Knee	n/a	467915
+312.742333	0.0	pushHold	low2high	17	False	Left	Knee	n/a	469113
+318.863333	0.0	targetOff	low2high	17	False	Left	Knee	n/a	478295
+319.249333	0.0	pushStop	low2high	17	False	Left	Knee	n/a	478874
+321.731333	0.0	pushEnd	low2high	17	False	Left	Knee	n/a	482597
+329.795333	0.0	targetOn	high2low	18	False	Left	Knee	n/a	494693
+331.109333	0.0	pushStart	high2low	18	False	Left	Knee	n/a	496664
+332.126333	0.0	pushHold	high2low	18	False	Left	Knee	n/a	498189
+340.403333	0.0	targetOff	high2low	18	False	Left	Knee	n/a	510605
+340.931333	0.0	pushStop	high2low	18	False	Left	Knee	n/a	511397
+342.049333	0.0	pushEnd	high2low	18	False	Left	Knee	n/a	513074
+349.846333	0.0	targetOn	high2low	19	False	Left	Knee	n/a	524769
+349.952333	0.0	pushStart	high2low	19	False	Left	Knee	n/a	524928
+350.889333	0.0	pushHold	high2low	19	False	Left	Knee	n/a	526334
+358.579333	0.0	targetOff	high2low	19	False	Left	Knee	n/a	537869
+359.100333	0.0	pushStop	high2low	19	False	Left	Knee	n/a	538650
+360.013333	0.0	pushEnd	high2low	19	False	Left	Knee	n/a	540020

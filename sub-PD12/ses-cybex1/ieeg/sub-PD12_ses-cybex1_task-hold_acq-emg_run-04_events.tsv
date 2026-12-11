@@ -1,0 +1,67 @@
+onset	duration	trial_type	value	epoch	bad_epoch	side	joint	comment	sample
+9.441333	0.0	targetOn	low	1	0.0	left	Knee	n/a	14162
+12.609333	0.0	pushStart	low	1	0.0	left	Knee	n/a	18914
+13.78313	0.0	pushHold	low	1	0.0	left	Knee	n/a	20675
+18.121333	0.0	targetOff	low	1	0.0	left	Knee	n/a	27182
+19.488333	0.0	pushStop	low	1	0.0	left	Knee	n/a	29232
+20.174292	0.0	pushEnd	low	1	0.0	left	Knee	n/a	30261
+26.224333	0.0	targetOn	low	2	1.0	left	Knee	too many torque modulations	39336
+26.996333	0.0	pushStart	low	2	1.0	left	Knee	too many torque modulations	40494
+28.161881	0.0	pushHold	low	2	1.0	left	Knee	too many torque modulations	42243
+45.767333	0.0	targetOff	low	2	1.0	left	Knee	too many torque modulations	68651
+46.281333	0.0	pushStop	low	2	1.0	left	Knee	too many torque modulations	69422
+47.330196	0.0	pushEnd	low	2	1.0	left	Knee	too many torque modulations	70995
+52.855333	0.0	targetOn	high	3	0.0	left	Knee	n/a	79283
+53.777333	0.0	pushStart	high	3	0.0	left	Knee	n/a	80666
+55.011132	0.0	pushHold	high	3	0.0	left	Knee	n/a	82517
+61.168333	0.0	targetOff	high	3	0.0	left	Knee	n/a	91752
+62.890333	0.0	pushStop	high	3	0.0	left	Knee	n/a	94335
+63.777281	0.0	pushEnd	high	3	0.0	left	Knee	n/a	95666
+70.674333	0.0	targetOn	low	4	0.0	left	Knee	n/a	106011
+71.359333	0.0	pushStart	low	4	0.0	left	Knee	n/a	107039
+73.290834	0.0	pushHold	low	4	0.0	left	Knee	n/a	109936
+77.819333	0.0	targetOff	low	4	0.0	left	Knee	n/a	116729
+80.569333	0.0	pushStop	low	4	0.0	left	Knee	n/a	120854
+82.243468	0.0	pushEnd	low	4	0.0	left	Knee	n/a	123365
+87.455333	0.0	targetOn	high	5	0.0	left	Knee	n/a	131183
+88.524333	0.0	pushStart	high	5	0.0	left	Knee	n/a	132786
+90.985517	0.0	pushHold	high	5	0.0	left	Knee	n/a	136478
+99.601333	0.0	targetOff	high	5	0.0	left	Knee	n/a	149402
+99.742333	0.0	pushStop	high	5	0.0	left	Knee	n/a	149613
+101.663341	0.0	pushEnd	high	5	0.0	left	Knee	n/a	152495
+109.772333	0.0	targetOn	low	6	0.0	left	Knee	n/a	164658
+110.495333	0.0	pushStart	low	6	0.0	left	Knee	n/a	165743
+111.981053	0.0	pushHold	low	6	0.0	left	Knee	n/a	167972
+121.017333	0.0	targetOff	low	6	0.0	left	Knee	n/a	181526
+122.099333	0.0	pushStop	low	6	0.0	left	Knee	n/a	183149
+123.734343	0.0	pushEnd	low	6	0.0	left	Knee	n/a	185602
+133.171333	0.0	targetOn	high	7	0.0	left	Knee	two steps to stop	199757
+134.759333	0.0	pushStart	high	7	0.0	left	Knee	two steps to stop	202139
+136.221267	0.0	pushHold	high	7	0.0	left	Knee	two steps to stop	204332
+145.751333	0.0	targetOff	high	7	0.0	left	Knee	two steps to stop	218627
+146.963333	0.0	pushStop	high	7	0.0	left	Knee	two steps to stop	220445
+149.142689	0.0	pushEnd	high	7	0.0	left	Knee	two steps to stop	223714
+156.871333	0.0	targetOn	low	8	0.0	left	Knee	n/a	235307
+158.791333	0.0	pushStart	low	8	0.0	left	Knee	n/a	238187
+160.130777	0.0	pushHold	low	8	0.0	left	Knee	n/a	240196
+164.550333	0.0	targetOff	low	8	0.0	left	Knee	n/a	246825
+166.499333	0.0	pushStop	low	8	0.0	left	Knee	n/a	249749
+168.065481	0.0	pushEnd	low	8	0.0	left	Knee	n/a	252098
+174.483333	0.0	targetOn	high	9	0.0	left	Knee	n/a	261725
+175.516333	0.0	pushStart	high	9	0.0	left	Knee	n/a	263274
+176.498382	0.0	pushHold	high	9	0.0	left	Knee	n/a	264748
+185.253333	0.0	targetOff	high	9	0.0	left	Knee	n/a	277880
+185.771333	0.0	pushStop	high	9	0.0	left	Knee	n/a	278657
+187.65561	0.0	pushEnd	high	9	0.0	left	Knee	n/a	281483
+196.738333	0.0	targetOn	high	10	0.0	left	Knee	n/a	295107
+197.837333	0.0	pushStart	high	10	0.0	left	Knee	n/a	296756
+199.123346	0.0	pushHold	high	10	0.0	left	Knee	n/a	298685
+206.751333	0.0	targetOff	high	10	0.0	left	Knee	n/a	310127
+208.527333	0.0	pushStop	high	10	0.0	left	Knee	n/a	312791
+211.432646	0.0	pushEnd	high	10	0.0	left	Knee	n/a	317149
+218.853333	0.0	targetOn	low	11	1.0	left	Knee	have not waited 5s before trigger stop	328280
+219.288333	0.0	pushStart	low	11	1.0	left	Knee	have not waited 5s before trigger stop	328932
+220.705989	0.0	pushHold	low	11	1.0	left	Knee	have not waited 5s before trigger stop	331059
+229.965333	0.0	targetOff	low	11	1.0	left	Knee	have not waited 5s before trigger stop	344948
+231.010333	0.0	pushStop	low	11	1.0	left	Knee	have not waited 5s before trigger stop	346515
+233.329915	0.0	pushEnd	low	11	1.0	left	Knee	have not waited 5s before trigger stop	349995

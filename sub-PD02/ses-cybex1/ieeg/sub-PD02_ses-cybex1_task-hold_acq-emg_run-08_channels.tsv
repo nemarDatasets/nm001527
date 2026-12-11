@@ -1,0 +1,5 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	group	status	status_description	description
+Tibialis Anterior	EMG	V	n/a	n/a	1000.0	n/a	n/a	good	n/a	surface EMG Tibialis Anterior
+Soleus	EMG	V	n/a	n/a	1000.0	n/a	n/a	good	n/a	surface EMG Soleus
+Vastus lateralis	EMG	V	n/a	n/a	1000.0	n/a	n/a	good	n/a	surface EMG Vastus lateralis
+Semitendinosus	EMG	V	n/a	n/a	1000.0	n/a	n/a	good	n/a	surface EMG Semitendinosus

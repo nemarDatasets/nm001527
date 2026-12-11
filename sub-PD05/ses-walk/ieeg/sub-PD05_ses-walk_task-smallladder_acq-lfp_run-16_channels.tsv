@@ -1,0 +1,8 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	group	status	status_description	description
+RightAB	DBS	n/a	n/a	n/a	1000.0	bipolar (contact pair in the channel name)	STN_R	good	n/a	STN local field potential, bipolar contact pair 'RightAB', right STN; unit not stored in the source file (99th percentile of |value| = 3.561e-06)
+LeftAB	DBS	n/a	n/a	n/a	1000.0	bipolar (contact pair in the channel name)	STN_L	good	n/a	STN local field potential, bipolar contact pair 'LeftAB', left STN; unit not stored in the source file (99th percentile of |value| = 1.907e-06)
+RightBC	DBS	n/a	n/a	n/a	1000.0	bipolar (contact pair in the channel name)	STN_R	good	n/a	STN local field potential, bipolar contact pair 'RightBC', right STN; unit not stored in the source file (99th percentile of |value| = 4.327e-06)
+LeftBC	DBS	n/a	n/a	n/a	1000.0	bipolar (contact pair in the channel name)	STN_L	good	n/a	STN local field potential, bipolar contact pair 'LeftBC', left STN; unit not stored in the source file (99th percentile of |value| = 1.599e-06)
+RightCD	DBS	n/a	n/a	n/a	1000.0	bipolar (contact pair in the channel name)	STN_R	good	n/a	STN local field potential, bipolar contact pair 'RightCD', right STN; unit not stored in the source file (99th percentile of |value| = 1.4e-05)
+LeftCD	DBS	n/a	n/a	n/a	1000.0	bipolar (contact pair in the channel name)	STN_L	good	n/a	STN local field potential, bipolar contact pair 'LeftCD', left STN; unit not stored in the source file (99th percentile of |value| = 1.41e-06)
+stateMvt	MISC	n/a	n/a	n/a	1000.0	n/a	n/a	good	n/a	gait state code per LFP sample (dataFile.stateMvt.vals); code meanings in task-*_acq-lfp_channels.json / README

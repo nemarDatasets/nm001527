@@ -1,0 +1,7 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	group	status	status_description	description
+Left A-B	DBS	V	n/a	n/a	1000.0	bipolar (contact pair in the channel name)	STN_L	good	n/a	STN local field potential, bipolar contact pair 'Left A-B', left STN
+Left B-C	DBS	V	n/a	n/a	1000.0	bipolar (contact pair in the channel name)	STN_L	good	n/a	STN local field potential, bipolar contact pair 'Left B-C', left STN
+Left C-D	DBS	V	n/a	n/a	1000.0	bipolar (contact pair in the channel name)	STN_L	good	n/a	STN local field potential, bipolar contact pair 'Left C-D', left STN
+Right A-B	DBS	V	n/a	n/a	1000.0	bipolar (contact pair in the channel name)	STN_R	good	n/a	STN local field potential, bipolar contact pair 'Right A-B', right STN
+Right B-C	DBS	V	n/a	n/a	1000.0	bipolar (contact pair in the channel name)	STN_R	good	n/a	STN local field potential, bipolar contact pair 'Right B-C', right STN
+Right C-D	DBS	V	n/a	n/a	1000.0	bipolar (contact pair in the channel name)	STN_R	good	n/a	STN local field potential, bipolar contact pair 'Right C-D', right STN

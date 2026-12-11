@@ -1,0 +1,5 @@
+{
+  "iEEGCoordinateSystem": "Other",
+  "iEEGCoordinateUnits": "n/a",
+  "iEEGCoordinateSystemDescription": "No electrode coordinates are in the release; DBS leads targeted the subthalamic nucleus bilaterally (article). Rows are the bipolar LFP channels; x, y, z = n/a."
+}

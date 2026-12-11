@@ -1,0 +1,14 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	group	status	status_description	description
+Left TA	EMG	µV	n/a	n/a	1499.9999999999993	n/a	n/a	good	n/a	surface EMG Left TA
+Left MG	EMG	µV	n/a	n/a	1499.9999999999993	n/a	n/a	good	n/a	surface EMG Left MG
+Left LG	EMG	µV	n/a	n/a	1499.9999999999993	n/a	n/a	good	n/a	surface EMG Left LG
+Left VM	EMG	µV	n/a	n/a	1499.9999999999993	n/a	n/a	good	n/a	surface EMG Left VM
+Left RF	EMG	µV	n/a	n/a	1499.9999999999993	n/a	n/a	good	n/a	surface EMG Left RF
+Left ST	EMG	µV	n/a	n/a	1499.9999999999993	n/a	n/a	good	n/a	surface EMG Left ST
+Right TA	EMG	µV	n/a	n/a	1499.9999999999993	n/a	n/a	good	n/a	surface EMG Right TA
+Right MG	EMG	µV	n/a	n/a	1499.9999999999993	n/a	n/a	good	n/a	surface EMG Right MG
+Right LG	EMG	µV	n/a	n/a	1499.9999999999993	n/a	n/a	good	n/a	surface EMG Right LG
+Right VM	EMG	µV	n/a	n/a	1499.9999999999993	n/a	n/a	good	n/a	surface EMG Right VM
+Right RF	EMG	µV	n/a	n/a	1499.9999999999993	n/a	n/a	good	n/a	surface EMG Right RF
+Right ST	EMG	µV	n/a	n/a	1499.9999999999993	n/a	n/a	good	n/a	surface EMG Right ST
+DBS trigger	TRIG	µV	n/a	n/a	1499.9999999999993	n/a	n/a	good	n/a	synchronisation trigger recorded on the EMG system (DBS/Percept stimulation artefact or pulse)

@@ -1,0 +1,20 @@
+participant_id	manuscript_id	lfp_recording_system	age	sex	diagnosis	sessions
+sub-PD02	E4	externalised leads	n/a	n/a	Parkinson's disease	cybex1
+sub-PD03	n/a	n/a	n/a	n/a	Parkinson's disease	cybex1
+sub-PD04	E6	externalised leads	n/a	n/a	Parkinson's disease	gait1,walk
+sub-PD05	E5	externalised leads	n/a	n/a	Parkinson's disease	cybex1,walk
+sub-PD06	E2	externalised leads	n/a	n/a	Parkinson's disease	cybex1,cybex2,walk
+sub-PD07	E1	externalised leads	n/a	n/a	Parkinson's disease	cybex1,cybex2,walk
+sub-PD08	E7	externalised leads	n/a	n/a	Parkinson's disease	cybex1,walk
+sub-PD09	E3	externalised leads	n/a	n/a	Parkinson's disease	cybex1,walk
+sub-PD10	P6	Medtronic Percept PC	n/a	n/a	Parkinson's disease	cybex1
+sub-PD12	n/a	n/a	n/a	n/a	Parkinson's disease	cybex1
+sub-PD13	P4	Medtronic Percept PC	n/a	n/a	Parkinson's disease	cybex1,walk
+sub-PD14	P5	Medtronic Percept PC	n/a	n/a	Parkinson's disease	cybex1,cybex2
+sub-PD15	P7	Medtronic Percept PC	n/a	n/a	Parkinson's disease	cybex2
+sub-PD17	P8	Medtronic Percept PC	n/a	n/a	Parkinson's disease	cybex1,walk
+sub-PD18	P9	Medtronic Percept PC	n/a	n/a	Parkinson's disease	cybex1,cybex2
+sub-PD19	P1	Medtronic Percept PC	n/a	n/a	Parkinson's disease	cybex1,walk
+sub-PD20	P10	Medtronic Percept PC	n/a	n/a	Parkinson's disease	cybex2,walk
+sub-PD21	P2	Medtronic Percept PC	n/a	n/a	Parkinson's disease	cybex2,walk
+sub-PD22	P3	Medtronic Percept PC	n/a	n/a	Parkinson's disease	cybex1,walk

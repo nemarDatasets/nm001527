@@ -1,0 +1,20 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	group	status	status_description	description
+Fz	EEG	µV	n/a	n/a	8192.0	n/a	n/a	good	n/a	scalp EEG Fz
+Cz	EEG	µV	n/a	n/a	8192.0	n/a	n/a	good	n/a	scalp EEG Cz
+C2	EEG	µV	n/a	n/a	8192.0	n/a	n/a	good	n/a	scalp EEG C2
+C4	EEG	µV	n/a	n/a	8192.0	n/a	n/a	good	n/a	scalp EEG C4
+F4	EEG	µV	n/a	n/a	8192.0	n/a	n/a	good	n/a	scalp EEG F4
+F6	EEG	µV	n/a	n/a	8192.0	n/a	n/a	good	n/a	scalp EEG F6
+Fp2	EEG	µV	n/a	n/a	8192.0	n/a	n/a	good	n/a	scalp EEG Fp2
+AF4	EEG	µV	n/a	n/a	8192.0	n/a	n/a	good	n/a	scalp EEG AF4
+FC4	EEG	µV	n/a	n/a	8192.0	n/a	n/a	good	n/a	scalp EEG FC4
+FC2	EEG	µV	n/a	n/a	8192.0	n/a	n/a	good	n/a	scalp EEG FC2
+FCz	EEG	µV	n/a	n/a	8192.0	n/a	n/a	good	n/a	scalp EEG FCz
+C3	EEG	µV	n/a	n/a	8192.0	n/a	n/a	good	n/a	scalp EEG C3
+F3	EEG	µV	n/a	n/a	8192.0	n/a	n/a	good	n/a	scalp EEG F3
+F5	EEG	µV	n/a	n/a	8192.0	n/a	n/a	good	n/a	scalp EEG F5
+Fp1	EEG	µV	n/a	n/a	8192.0	n/a	n/a	good	n/a	scalp EEG Fp1
+C1	EEG	µV	n/a	n/a	8192.0	n/a	n/a	good	n/a	scalp EEG C1
+FC1	EEG	µV	n/a	n/a	8192.0	n/a	n/a	good	n/a	scalp EEG FC1
+FC3	EEG	µV	n/a	n/a	8192.0	n/a	n/a	good	n/a	scalp EEG FC3
+AF3	EEG	µV	n/a	n/a	8192.0	n/a	n/a	good	n/a	scalp EEG AF3

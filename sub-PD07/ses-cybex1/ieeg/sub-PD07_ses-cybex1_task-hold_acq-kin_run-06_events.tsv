@@ -1,0 +1,109 @@
+onset	duration	trial_type	value	epoch	bad_epoch	side	joint	comment	sample
+16.323	0.0	targetOn	high	1	1.0	Left	Knee	Push at 14s	16323
+17.221	0.0	pushStart	high	1	1.0	Left	Knee	Push at 14s	17221
+18.85	0.0	pushHold	high	1	1.0	Left	Knee	Push at 14s	18850
+23.536	0.0	targetOff	high	1	1.0	Left	Knee	Push at 14s	23536
+23.847	0.0	pushStop	high	1	1.0	Left	Knee	Push at 14s	23847
+25.431	0.0	pushEnd	high	1	1.0	Left	Knee	Push at 14s	25431
+34.287	0.0	targetOn	low	2	0.0	Left	Knee	n/a	34287
+34.647	0.0	pushStart	low	2	0.0	Left	Knee	n/a	34647
+35.37	0.0	pushHold	low	2	0.0	Left	Knee	n/a	35370
+40.234	0.0	targetOff	low	2	0.0	Left	Knee	n/a	40234
+40.801	0.0	pushStop	low	2	0.0	Left	Knee	n/a	40801
+42.194	0.0	pushEnd	low	2	0.0	Left	Knee	n/a	42194
+52.339	0.0	targetOn	high	3	0.0	Left	Knee	n/a	52339
+53.103	0.0	pushStart	high	3	0.0	Left	Knee	n/a	53103
+54.971	0.0	pushHold	high	3	0.0	Left	Knee	n/a	54971
+59.417	0.0	targetOff	high	3	0.0	Left	Knee	n/a	59417
+60.561	0.0	pushStop	high	3	0.0	Left	Knee	n/a	60561
+62.809	0.0	pushEnd	high	3	0.0	Left	Knee	n/a	62809
+70.054	0.0	targetOn	high	4	1.0	Left	Knee	EMG contraction before push	70054
+70.441	0.0	pushStart	high	4	1.0	Left	Knee	EMG contraction before push	70441
+71.441	0.0	pushHold	high	4	1.0	Left	Knee	EMG contraction before push	71441
+76.367	0.0	targetOff	high	4	1.0	Left	Knee	EMG contraction before push	76367
+77.564	0.0	pushStop	high	4	1.0	Left	Knee	EMG contraction before push	77564
+78.499	0.0	pushEnd	high	4	1.0	Left	Knee	EMG contraction before push	78499
+86.734	0.0	targetOn	low	5	0.0	Left	Knee	n/a	86734
+87.133	0.0	pushStart	low	5	0.0	Left	Knee	n/a	87133
+87.854	0.0	pushHold	low	5	0.0	Left	Knee	n/a	87854
+92.75	0.0	targetOff	low	5	0.0	Left	Knee	n/a	92750
+93.364	0.0	pushStop	low	5	0.0	Left	Knee	n/a	93364
+94.467	0.0	pushEnd	low	5	0.0	Left	Knee	n/a	94467
+101.571	0.0	targetOn	high	6	1.0	Left	Knee	LFP artifact at 111.5s	101571
+102.107	0.0	pushStart	high	6	1.0	Left	Knee	LFP artifact at 111.5s	102107
+103.07	0.0	pushHold	high	6	1.0	Left	Knee	LFP artifact at 111.5s	103070
+107.983	0.0	targetOff	high	6	1.0	Left	Knee	LFP artifact at 111.5s	107983
+108.68	0.0	pushStop	high	6	1.0	Left	Knee	LFP artifact at 111.5s	108680
+109.759	0.0	pushEnd	high	6	1.0	Left	Knee	LFP artifact at 111.5s	109759
+117.936	0.0	targetOn	low	7	0.0	Left	Knee	n/a	117936
+118.26	0.0	pushStart	low	7	0.0	Left	Knee	n/a	118260
+118.942	0.0	pushHold	low	7	0.0	Left	Knee	n/a	118942
+123.8	0.0	targetOff	low	7	0.0	Left	Knee	n/a	123800
+124.248	0.0	pushStop	low	7	0.0	Left	Knee	n/a	124248
+125.651	0.0	pushEnd	low	7	0.0	Left	Knee	n/a	125651
+133.504	0.0	targetOn	high	8	1.0	Left	Knee	Push at 133s	133504
+134.934	0.0	pushStart	high	8	1.0	Left	Knee	Push at 133s	134934
+135.841	0.0	pushHold	high	8	1.0	Left	Knee	Push at 133s	135841
+140.714	0.0	targetOff	high	8	1.0	Left	Knee	Push at 133s	140714
+141.42	0.0	pushStop	high	8	1.0	Left	Knee	Push at 133s	141420
+142.752	0.0	pushEnd	high	8	1.0	Left	Knee	Push at 133s	142752
+150.054	0.0	targetOn	low	9	0.0	Left	Knee	n/a	150054
+150.437	0.0	pushStart	low	9	0.0	Left	Knee	n/a	150437
+151.114	0.0	pushHold	low	9	0.0	Left	Knee	n/a	151114
+155.9	0.0	targetOff	low	9	0.0	Left	Knee	n/a	155900
+156.679	0.0	pushStop	low	9	0.0	Left	Knee	n/a	156679
+157.468	0.0	pushEnd	low	9	0.0	Left	Knee	n/a	157468
+164.669	0.0	targetOn	high	10	1.0	Left	Knee	strong contraction before push	164669
+165.17	0.0	pushStart	high	10	1.0	Left	Knee	strong contraction before push	165170
+166.042	0.0	pushHold	high	10	1.0	Left	Knee	strong contraction before push	166042
+170.916	0.0	targetOff	high	10	1.0	Left	Knee	strong contraction before push	170916
+171.812	0.0	pushStop	high	10	1.0	Left	Knee	strong contraction before push	171812
+173.142	0.0	pushEnd	high	10	1.0	Left	Knee	strong contraction before push	173142
+180.003	0.0	targetOn	low	11	1.0	Left	Knee	strong contraction before push	180003
+180.488	0.0	pushStart	low	11	1.0	Left	Knee	strong contraction before push	180488
+181.321	0.0	pushHold	low	11	1.0	Left	Knee	strong contraction before push	181321
+186.067	0.0	targetOff	low	11	1.0	Left	Knee	strong contraction before push	186067
+186.707	0.0	pushStop	low	11	1.0	Left	Knee	strong contraction before push	186707
+188.095	0.0	pushEnd	low	11	1.0	Left	Knee	strong contraction before push	188095
+196.385	0.0	targetOn	high	12	0.0	Left	Knee	n/a	196385
+196.779	0.0	pushStart	high	12	0.0	Left	Knee	n/a	196779
+198.192	0.0	pushHold	high	12	0.0	Left	Knee	n/a	198192
+205.6	0.0	targetOff	high	12	0.0	Left	Knee	n/a	205600
+205.903	0.0	pushStop	high	12	0.0	Left	Knee	n/a	205903
+209.892	0.0	pushEnd	high	12	0.0	Left	Knee	n/a	209892
+214.536	0.0	targetOn	low	13	1.0	Left	Knee	Pull from 211 to 214s. LFP artifact at 211s	214536
+215.113	0.0	pushStart	low	13	1.0	Left	Knee	Pull from 211 to 214s. LFP artifact at 211s	215113
+215.882	0.0	pushHold	low	13	1.0	Left	Knee	Pull from 211 to 214s. LFP artifact at 211s	215882
+220.65	0.0	targetOff	low	13	1.0	Left	Knee	Pull from 211 to 214s. LFP artifact at 211s	220650
+221.72	0.0	pushStop	low	13	1.0	Left	Knee	Pull from 211 to 214s. LFP artifact at 211s	221720
+222.847	0.0	pushEnd	low	13	1.0	Left	Knee	Pull from 211 to 214s. LFP artifact at 211s	222847
+231.119	0.0	targetOn	low	14	1.0	Left	Knee	Push at 231s	231119
+231.878	0.0	pushStart	low	14	1.0	Left	Knee	Push at 231s	231878
+232.585	0.0	pushHold	low	14	1.0	Left	Knee	Push at 231s	232585
+237.364	0.0	targetOff	low	14	1.0	Left	Knee	Push at 231s	237364
+238.396	0.0	pushStop	low	14	1.0	Left	Knee	Push at 231s	238396
+239.199	0.0	pushEnd	low	14	1.0	Left	Knee	Push at 231s	239199
+246.015	0.0	targetOn	high	15	1.0	Left	Knee	Relax at 256s	246015
+246.614	0.0	pushStart	high	15	1.0	Left	Knee	Relax at 256s	246614
+248.157	0.0	pushHold	high	15	1.0	Left	Knee	Relax at 256s	248157
+261.332	0.0	targetOff	high	15	1.0	Left	Knee	Relax at 256s	261332
+261.333	0.0	pushStop	high	15	1.0	Left	Knee	Relax at 256s	261333
+262.824	0.0	pushEnd	high	15	1.0	Left	Knee	Relax at 256s	262824
+269.786	0.0	targetOn	high	16	0.0	Left	Knee	n/a	269786
+270.523	0.0	pushStart	high	16	0.0	Left	Knee	n/a	270523
+271.814	0.0	pushHold	high	16	0.0	Left	Knee	n/a	271814
+276.466	0.0	targetOff	high	16	0.0	Left	Knee	n/a	276466
+277.181	0.0	pushStop	high	16	0.0	Left	Knee	n/a	277181
+278.994	0.0	pushEnd	high	16	0.0	Left	Knee	n/a	278994
+285.832	0.0	targetOn	low	17	0.0	Left	Knee	n/a	285832
+286.301	0.0	pushStart	low	17	0.0	Left	Knee	n/a	286301
+286.711	0.0	pushHold	low	17	0.0	Left	Knee	n/a	286711
+292.031	0.0	targetOff	low	17	0.0	Left	Knee	n/a	292031
+292.765	0.0	pushStop	low	17	0.0	Left	Knee	n/a	292765
+293.607	0.0	pushEnd	low	17	0.0	Left	Knee	n/a	293607
+301.132	0.0	targetOn	high	18	1.0	Left	Knee	Left ST activated before push	301132
+302.193	0.0	pushStart	high	18	1.0	Left	Knee	Left ST activated before push	302193
+303.227	0.0	pushHold	high	18	1.0	Left	Knee	Left ST activated before push	303227
+307.85	0.0	targetOff	high	18	1.0	Left	Knee	Left ST activated before push	307850
+308.693	0.0	pushStop	high	18	1.0	Left	Knee	Left ST activated before push	308693
+309.828	0.0	pushEnd	high	18	1.0	Left	Knee	Left ST activated before push	309828

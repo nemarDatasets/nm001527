@@ -1,0 +1,42 @@
+{
+  "onset": {
+    "Description": "Seconds from the first sample of this file (source time minus SourceFirstSampleTime in the _ieeg.json)",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "0 (instantaneous)",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Column of the authors' 'epochs' table (MATLAB table in dataFile*.mat; one row per trial)",
+    "Levels": {
+      "targetOn": "target torque displayed",
+      "pushStart": "start of the push (torque/EMG onset)",
+      "pushHold": "target torque reached and held",
+      "targetOff": "target removed",
+      "pushStop": "start of the release",
+      "pushEnd": "end of the release"
+    }
+  },
+  "value": {
+    "Description": "torqueTarget column of the epochs table (target level of the trial)"
+  },
+  "epoch": {
+    "Description": "Row number of the trial in the epochs table"
+  },
+  "bad_epoch": {
+    "Description": "badEpoch column (authors' rejection flag)"
+  },
+  "side": {
+    "Description": "side column (moving leg)"
+  },
+  "joint": {
+    "Description": "joint column"
+  },
+  "comment": {
+    "Description": "comment column"
+  },
+  "sample": {
+    "Description": "onset x sampling frequency (0-based)"
+  }
+}

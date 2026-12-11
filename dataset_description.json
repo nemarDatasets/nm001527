@@ -1,0 +1,60 @@
+{
+  "Name": "Principles of gait encoding in the subthalamic nucleus of people with Parkinson's disease",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Yohann Thenaisie",
+    "Kyuhwa Lee",
+    "Charlotte Moerman",
+    "Stefano Scafa",
+    "Andrea Gálvez",
+    "Elvira Pirondini",
+    "Morgane Burri",
+    "Jimmy Ravier",
+    "Alessandro Puiatti",
+    "Ettore Accolla",
+    "Benoit Wicki",
+    "André Zacharia",
+    "Mayte Castro Jiménez",
+    "Julien Bally",
+    "Gregoire Courtine",
+    "Jocelyne Bloch",
+    "Eduardo Martin Moraud"
+  ],
+  "HowToAcknowledge": "Please cite \"Principles of gait encoding in the subthalamic nucleus of people with Parkinson's disease\" (https://zenodo.org/records/6867624) and the associated study (https://doi.org/10.1126/scitranslmed.abo1800).",
+  "EthicsApprovals": [
+    "Ethical Committee of the Canton de Vaud, Switzerland (CER-VD), ref PB_2017-00064; informed consent was obtained after the nature and possible consequences of the studies were explained."
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.5281/zenodo.6867624",
+    "https://doi.org/10.1126/scitranslmed.abo1800",
+    "https://doi.org/10.1101/2022.02.08.22270370"
+  ],
+  "Keywords": [
+    "subthalamic nucleus",
+    "local field potential",
+    "deep brain stimulation",
+    "Parkinson's disease",
+    "gait",
+    "freezing of gait",
+    "EMG",
+    "isokinetic dynamometer",
+    "Medtronic Percept"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://zenodo.org/records/6867624",
+      "DOI": "10.5281/zenodo.6867624",
+      "Version": "1.0"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "b3w10_convert_gait.py",
+      "Description": "Signal streams of the authors' per-recording MATLAB files (dataFile*.mat) written unchanged (float64 -> float32) as BrainVision, one file per stream and sampling rate; the authors' gait-event and epoch tables to events.tsv. Code in code/.",
+      "CodeURL": "n/a"
+    }
+  ],
+  "Version": "1.0.0"
+}

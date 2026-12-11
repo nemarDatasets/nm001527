@@ -1,0 +1,11 @@
+filename	acq_time
+ieeg/sub-PD20_ses-walk_task-bigladder_acq-emg_run-05_ieeg.vhdr	n/a
+ieeg/sub-PD20_ses-walk_task-bigladder_acq-lfp_run-05_ieeg.vhdr	n/a
+ieeg/sub-PD20_ses-walk_task-mixladder_acq-emg_run-04_ieeg.vhdr	n/a
+ieeg/sub-PD20_ses-walk_task-mixladder_acq-lfp_run-04_ieeg.vhdr	n/a
+ieeg/sub-PD20_ses-walk_task-obstacle_acq-emg_run-02_ieeg.vhdr	n/a
+ieeg/sub-PD20_ses-walk_task-obstacle_acq-lfp_run-02_ieeg.vhdr	n/a
+ieeg/sub-PD20_ses-walk_task-smallladder_acq-emg_run-03_ieeg.vhdr	n/a
+ieeg/sub-PD20_ses-walk_task-smallladder_acq-lfp_run-03_ieeg.vhdr	n/a
+ieeg/sub-PD20_ses-walk_task-stairs_acq-emg_run-01_ieeg.vhdr	n/a
+ieeg/sub-PD20_ses-walk_task-stairs_acq-lfp_run-01_ieeg.vhdr	n/a

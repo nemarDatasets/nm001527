@@ -1,0 +1,3 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	group	status	status_description	description
+ZERO_TWO_LEFT	DBS	µV	n/a	n/a	250.0	bipolar (contact pair in the channel name)	STN_L	good	n/a	STN local field potential, bipolar contact pair 'ZERO_TWO_LEFT', left STN
+ZERO_TWO_RIGHT	DBS	µV	n/a	n/a	250.0	bipolar (contact pair in the channel name)	STN_R	good	n/a	STN local field potential, bipolar contact pair 'ZERO_TWO_RIGHT', right STN

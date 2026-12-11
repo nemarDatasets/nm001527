@@ -1,0 +1,5 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	group	status	status_description	description
+Tibialis Anterior	EMG	V	n/a	n/a	1499.9999999999993	n/a	n/a	good	n/a	surface EMG Tibialis Anterior
+Gastrocnemius Medialis	EMG	V	n/a	n/a	1499.9999999999993	n/a	n/a	good	n/a	surface EMG Gastrocnemius Medialis
+Rectus Femoris	EMG	V	n/a	n/a	1499.9999999999993	n/a	n/a	good	n/a	surface EMG Rectus Femoris
+Semitendinosus	EMG	V	n/a	n/a	1499.9999999999993	n/a	n/a	good	n/a	surface EMG Semitendinosus

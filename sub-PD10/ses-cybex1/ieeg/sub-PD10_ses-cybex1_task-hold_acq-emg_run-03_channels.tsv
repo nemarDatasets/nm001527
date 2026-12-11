@@ -1,0 +1,2 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	group	status	status_description	description
+emg1	EMG	n/a	n/a	n/a	1499.9999999999993	n/a	n/a	good	n/a	surface EMG emg1; unit not stored in the source file (99th percentile of |value| = 51.93)
