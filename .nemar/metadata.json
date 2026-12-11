@@ -1,0 +1,172 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Yohann Thenaisie": {
+      "orcid": "0000-0002-9936-5821",
+      "affiliations": [
+        {
+          "name": "CHUV Lausane"
+        }
+      ]
+    },
+    "Kyuhwa Lee": {
+      "orcid": "0000-0002-3854-4690",
+      "affiliations": [
+        {
+          "name": "Wyss Center for Bio and Neuroengineering"
+        }
+      ]
+    },
+    "Charlotte Moerman": {},
+    "Stefano Scafa": {},
+    "Andrea Gálvez": {},
+    "Elvira Pirondini": {
+      "orcid": "0000-0002-8078-3951",
+      "affiliations": [
+        {
+          "name": "U. Pittsburgh"
+        }
+      ]
+    },
+    "Morgane Burri": {},
+    "Jimmy Ravier": {},
+    "Alessandro Puiatti": {
+      "orcid": "0000-0002-9745-1515",
+      "affiliations": [
+        {
+          "name": "SUPSI"
+        }
+      ]
+    },
+    "Ettore Accolla": {
+      "orcid": "0000-0003-1234-8808",
+      "affiliations": [
+        {
+          "name": "Department of Neurology, Hôpital Fribourgeois, Fribourg University, Fribourg CH-1708, Switzerland."
+        }
+      ]
+    },
+    "Benoit Wicki": {},
+    "André Zacharia": {},
+    "Mayte Castro Jiménez": {
+      "orcid": "0000-0003-4165-4804",
+      "affiliations": [
+        {
+          "name": "Department of Neurology, Lausanne University Hospital (CHUV) and University of Lausanne, Lausanne CH-1011, Switzerland."
+        }
+      ]
+    },
+    "Julien Bally": {
+      "orcid": "0000-0002-0970-8844",
+      "affiliations": [
+        {
+          "name": "CHUV Lausanne"
+        }
+      ]
+    },
+    "Gregoire Courtine": {
+      "orcid": "0000-0002-5744-4142",
+      "affiliations": [
+        {
+          "name": "EPFL"
+        }
+      ]
+    },
+    "Jocelyne Bloch": {
+      "orcid": "0000-0002-6405-1590",
+      "affiliations": [
+        {
+          "name": "CHUV Lausanne"
+        }
+      ]
+    },
+    "Eduardo Martin Moraud": {
+      "orcid": "0000-0002-6148-7065",
+      "affiliations": [
+        {
+          "name": "Department of Clinical Neurosciences, Lausanne University Hospital (CHUV) and University of Lausanne (UNIL), Lausanne CH-1011, Switzerland."
+        },
+        {
+          "name": "NeuroRestore, Defitech Centre for Interventional Neurotherapies, CHUV, UNIL, and Ecole Polytechnique Fédérale de Lausanne (EPFL), Lausanne CH-1011, Switzerland."
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.6867624",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1126/scitranslmed.abo1800",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1101/2022.02.08.22270370",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001527",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001527",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Principles of gait encoding in the subthalamic nucleus of people with Parkinson's disease",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "sizes": [
+    "5.56 GB (1008 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "A BIDS-iEEG derivative conversion of subthalamic nucleus (STN) local field potential recordings from 19 people with Parkinson's disease, totaling about 43 hours. The recordings were acquired with a sensing-enabled deep brain stimulation device during gait, together with EMG and isokinetic dynamometer data. The data support analysis of how gait is encoded in STN activity, including freezing of gait.",
+  "methods_description": "Signal streams from the authors' per-recording MATLAB files were written unchanged (float64 to float32) as BrainVision files, one per stream and sampling rate. The authors' gait-event and epoch tables were converted to events.tsv.",
+  "keywords": [
+    {
+      "term": "subthalamic nucleus"
+    },
+    {
+      "term": "local field potential"
+    },
+    {
+      "term": "Deep Brain Stimulation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
+    },
+    {
+      "term": "Parkinson's disease"
+    },
+    {
+      "term": "gait"
+    },
+    {
+      "term": "freezing of gait"
+    },
+    {
+      "term": "iEEG"
+    },
+    {
+      "term": "EMG"
+    }
+  ],
+  "source_hash": "c5f8740b62243930bb59a7694b0fce22bcc2759dfea26d9705484adba9997f30"
+}
