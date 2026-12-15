@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Principles of gait encoding in the subthalamic nucleus of people with Parkinson's disease",
+  "description": "A BIDS-iEEG conversion of subthalamic nucleus (STN) local field potential recordings from 19 people with Parkinson's disease, totaling about 43 hours, collected during gait with a sensing-enabled deep brain stimulation implant. The recordings accompany a study of how the STN encodes gait, including freezing of gait, and are converted from the original Zenodo deposit into BrainVision float32 files with gait-event tables.",
+  "methods_description": "Signal streams from the authors' per-recording MATLAB files were written unchanged (float64 to float32) as BrainVision files, one per stream and sampling rate. The authors' gait-event and epoch tables were converted to events.tsv.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
   "authors": {
     "Yohann Thenaisie": {
       "orcid": "0000-0002-9936-5821",
@@ -93,53 +98,6 @@
       ]
     }
   },
-  "related_identifiers": [
-    {
-      "identifier": "10.5281/zenodo.6867624",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "10.1126/scitranslmed.abo1800",
-      "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.1101/2022.02.08.22270370",
-      "identifier_type": "DOI",
-      "relation_type": "References"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/nm001527",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm001527",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    }
-  ],
-  "title": "Principles of gait encoding in the subthalamic nucleus of people with Parkinson's disease",
-  "license": "CC-BY-4.0",
-  "dataset_type": "derivative",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "ieeg"
-  ],
-  "resource_type_specific": "iEEG Dataset",
-  "sizes": [
-    "5.56 GB (1008 files)"
-  ],
-  "formats": [
-    ".eeg",
-    ".json",
-    ".tsv",
-    ".vhdr",
-    ".vmrk"
-  ],
-  "description": "A BIDS-iEEG derivative conversion of subthalamic nucleus (STN) local field potential recordings from 19 people with Parkinson's disease, totaling about 43 hours. The recordings were acquired with a sensing-enabled deep brain stimulation device during gait, together with EMG and isokinetic dynamometer data. The data support analysis of how gait is encoded in STN activity, including freezing of gait.",
-  "methods_description": "Signal streams from the authors' per-recording MATLAB files were written unchanged (float64 to float32) as BrainVision files, one per stream and sampling rate. The authors' gait-event and epoch tables were converted to events.tsv.",
   "keywords": [
     {
       "term": "subthalamic nucleus"
@@ -167,6 +125,50 @@
     {
       "term": "EMG"
     }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.6867624",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1126/scitranslmed.abo1800",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1101/2022.02.08.22270370",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001527",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001527",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "sizes": [
+    "5.56 GB (1008 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
   ],
   "source_hash": "c5f8740b62243930bb59a7694b0fce22bcc2759dfea26d9705484adba9997f30"
 }
