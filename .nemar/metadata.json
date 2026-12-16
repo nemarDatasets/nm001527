@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Principles of gait encoding in the subthalamic nucleus of people with Parkinson's disease",
-  "description": "A BIDS-iEEG conversion of subthalamic nucleus (STN) local field potential recordings from 19 people with Parkinson's disease, totaling about 43 hours, collected during gait with a sensing-enabled deep brain stimulation implant. The recordings accompany a study of how the STN encodes gait, including freezing of gait, and are converted from the original Zenodo deposit into BrainVision float32 files with gait-event tables.",
+  "description": "A BIDS-iEEG derivative conversion of subthalamic nucleus (STN) local field potential recordings from 19 people with Parkinson's disease, totaling about 43 hours. Recordings were made with a sensing-enabled deep brain stimulation device (Medtronic Percept) during gait, alongside EMG and isokinetic dynamometer data. The data support analysis of how the STN encodes gait and freezing of gait. The conversion is based on the original Zenodo deposit.",
   "methods_description": "Signal streams from the authors' per-recording MATLAB files were written unchanged (float64 to float32) as BrainVision files, one per stream and sampling rate. The authors' gait-event and epoch tables were converted to events.tsv.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
@@ -114,7 +114,9 @@
       "term": "Parkinson's disease"
     },
     {
-      "term": "gait"
+      "term": "Gait",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005684"
     },
     {
       "term": "freezing of gait"
@@ -168,7 +170,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "c5f8740b62243930bb59a7694b0fce22bcc2759dfea26d9705484adba9997f30"
+  "source_hash": "9aad965935fc617ad774cd09a44d9ea2f29d851876cc8493a9b94ec861e14071"
 }
