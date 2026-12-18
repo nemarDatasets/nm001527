@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Principles of gait encoding in the subthalamic nucleus of people with Parkinson's disease",
-  "description": "A BIDS-iEEG derivative conversion of subthalamic nucleus (STN) local field potential recordings from 19 people with Parkinson's disease, totaling about 43 hours. Recordings were made with a sensing-enabled deep brain stimulation device (Medtronic Percept) during gait, alongside EMG and isokinetic dynamometer data. The data support analysis of how the STN encodes gait and freezing of gait. The conversion is based on the original Zenodo deposit.",
-  "methods_description": "Signal streams from the authors' per-recording MATLAB files were written unchanged (float64 to float32) as BrainVision files, one per stream and sampling rate. The authors' gait-event and epoch tables were converted to events.tsv.",
+  "description": "A BIDS-iEEG derivative conversion of subthalamic nucleus (STN) local field potential recordings from 19 people with Parkinson's disease, totaling about 43 hours. The recordings were made with a sensing-enabled deep brain stimulation implant during gait and accompany a study of how the STN encodes gait. Signals were converted from the original MATLAB files to BrainVision float32 format, with gait events and epochs provided in events.tsv.",
+  "methods_description": "Continuous neural streams were taken from per-recording MATLAB files of the Zenodo version 1.0 deposit. They were converted from float64 to float32 and written as BrainVision files, one per stream and sampling rate. Gait-event and epoch tables were written to events.tsv.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -111,7 +111,9 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
     },
     {
-      "term": "Parkinson's disease"
+      "term": "Parkinson Disease",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D010300"
     },
     {
       "term": "Gait",
@@ -123,9 +125,6 @@
     },
     {
       "term": "iEEG"
-    },
-    {
-      "term": "EMG"
     }
   ],
   "related_identifiers": [
@@ -173,5 +172,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "9aad965935fc617ad774cd09a44d9ea2f29d851876cc8493a9b94ec861e14071"
+  "source_hash": "364d20aae27d6c0cdee4b680763d05e64be79b72a0d1602ea9506180db6c0f7d"
 }
