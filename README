@@ -14,3 +14,7 @@ Minimized BIDS-iEEG (`DatasetType: derivative`, BrainVision IEEE `float32`) conv
 
 - **Licence recorded for this deposit:** `CC-BY-4.0` (Distributed under CC-BY-4.0 matching Zenodo version 1.0 record 10.5281/zenodo.6867624. See `LICENSE`).
 - **Ethics approvals recorded in `dataset_description.json`:** `"Ethical Committee of the Canton de Vaud, Switzerland (CER-VD), ref PB_2017-00064; informed consent was obtained after the nature and possible consequences of the studies were explained."`.
+
+## Retained Streams and Numeric Precision
+
+Continuous neural recording streams were retained from the source MATLAB files and written with float64-to-float32 numeric precision conversion. The conversion script is not included in this release.

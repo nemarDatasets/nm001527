@@ -52,7 +52,7 @@
   "GeneratedBy": [
     {
       "Name": "b3w10_convert_gait.py",
-      "Description": "Signal streams of the authors' per-recording MATLAB files (dataFile*.mat) written unchanged (float64 -> float32) as BrainVision, one file per stream and sampling rate; the authors' gait-event and epoch tables to events.tsv. Code in code/.",
+      "Description": "Signal streams of the authors' per-recording MATLAB files (dataFile*.mat) written with float64-to-float32 numeric precision conversion (float64 -> float32) as BrainVision, one file per stream and sampling rate; the authors' gait-event and epoch tables to events.tsv. Conversion script not included in this release.",
       "CodeURL": "n/a"
     }
   ],
