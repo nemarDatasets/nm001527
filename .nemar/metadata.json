@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Principles of gait encoding in the subthalamic nucleus of people with Parkinson's disease",
-  "description": "A BIDS-iEEG derivative conversion of subthalamic nucleus (STN) local field potential recordings from 19 people with Parkinson's disease, totaling about 43 hours. The recordings were made with a sensing-enabled deep brain stimulation implant during gait and accompany a study of how the STN encodes gait. Signals were converted from the original MATLAB files to BrainVision float32 format, with gait events and epochs provided in events.tsv.",
-  "methods_description": "Continuous neural streams were taken from per-recording MATLAB files of the Zenodo version 1.0 deposit. They were converted from float64 to float32 and written as BrainVision files, one per stream and sampling rate. Gait-event and epoch tables were written to events.tsv.",
+  "description": "A BIDS-iEEG derivative conversion of subthalamic nucleus (STN) local field potential recordings from 19 people with Parkinson's disease, totalling about 43 hours. The recordings accompany a study of how gait is encoded in the STN and include gait events and epochs, EMG and isokinetic dynamometer streams. Signals were converted from the original MATLAB files to BrainVision float32 format.",
+  "methods_description": "Continuous neural recording streams from the authors' per-recording MATLAB files were converted from float64 to float32 and written as BrainVision files, one per stream and sampling rate. Gait-event and epoch tables were written to events.tsv.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -111,20 +111,25 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
     },
     {
-      "term": "Parkinson Disease",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D010300"
+      "term": "Parkinson's disease"
     },
     {
-      "term": "Gait",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005684"
+      "term": "gait"
     },
     {
       "term": "freezing of gait"
     },
     {
       "term": "iEEG"
+    },
+    {
+      "term": "EMG"
+    },
+    {
+      "term": "isokinetic dynamometer"
+    },
+    {
+      "term": "Medtronic Percept"
     }
   ],
   "related_identifiers": [
@@ -141,7 +146,7 @@
     {
       "identifier": "10.1101/2022.02.08.22270370",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001527",
@@ -172,5 +177,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "364d20aae27d6c0cdee4b680763d05e64be79b72a0d1602ea9506180db6c0f7d"
+  "source_hash": "896b0d2805bfb944f164567d5d017a3c7989ce02ae182ce57ba406a219fcfb81"
 }
